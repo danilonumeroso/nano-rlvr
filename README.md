@@ -14,6 +14,8 @@ Qwen2.5-Instruct trained with the same hyperparameters (lr 1e-5, 240 steps, 16 p
 
 ¹ with a 1024-token limit, measured on 128 problems; the other base figures use a 200-token limit.
 
+The trained 3B adapter is on Hugging Face: [dnumeroso/qwen2.5-3b-rlvr-countdown](https://huggingface.co/dnumeroso/qwen2.5-3b-rlvr-countdown) (non-commercial, Qwen Research License).
+
 ![validation accuracy during training](valid_curves.svg)
 
 The 3B model learned to search inside `<think>`. `[20, 14, 18]` → `108`:
