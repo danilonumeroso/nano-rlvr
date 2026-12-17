@@ -1,0 +1,16 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+
+# model weights and checkpoints are not part of the repo
+ckpt*/
+lora_out/
+*.safetensors
+*.pt
+*.bin
+
+# run logs and raw eval outputs
+run*.jsonl*
+*.out
+lmeval/

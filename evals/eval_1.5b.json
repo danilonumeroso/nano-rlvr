@@ -1,0 +1,160 @@
+{
+ "fresh_unseen_512/trained": {
+  "n": 512,
+  "acc": 0.51171875,
+  "fmt": 1.0,
+  "examples": [
+   {
+    "problem": {
+     "nums": [
+      20,
+      14,
+      18
+     ],
+     "target": 108
+    },
+    "reward": 0.1,
+    "completion": "<think>20 + 18 = 38, 38 + 14 = 52</think>\n<answer>(20 + 18) + 14</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      5,
+      1,
+      16
+     ],
+     "target": 20
+    },
+    "reward": 1.0,
+    "completion": "<think>5 + 16 = 21, 21 - 1 = 20</think>\n<answer>5 + 16 - 1</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      9,
+      17,
+      13
+     ],
+     "target": 2
+    },
+    "reward": 0.1,
+    "completion": "<think>9 - 17 + 13</think>\n<answer>9 - 17 + 13</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      17,
+      14,
+      11
+     ],
+     "target": 42
+    },
+    "reward": 1.0,
+    "completion": "<think>17 + 14 = 31, 31 + 11 = 42</think>\n<answer>17 + 14 + 11</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      16,
+      6,
+      9
+     ],
+     "target": 87
+    },
+    "reward": 1.0,
+    "completion": "<think>16 * 6 = 96, 96 - 9 = 87</think>\n<answer>16 * 6 - 9</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      18,
+      4,
+      4
+     ],
+     "target": 68
+    },
+    "reward": 1.0,
+    "completion": "<think>18 * 4 = 72, 72 - 4 = 68</think>\n<answer>18 * 4 - 4</answer>"
+   }
+  ]
+ },
+ "fresh_unseen_512/base": {
+  "n": 512,
+  "acc": 0.166015625,
+  "fmt": 0.89453125,
+  "examples": [
+   {
+    "problem": {
+     "nums": [
+      20,
+      14,
+      18
+     ],
+     "target": 108
+    },
+    "reward": 0.1,
+    "completion": "<think>20 * 18 = 360, 360 / 14 = 25.92857142857143</think> <answer>20 * 18 / 14</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      5,
+      1,
+      16
+     ],
+     "target": 20
+    },
+    "reward": 0.1,
+    "completion": "<answer>(16 - 5) * 1</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      9,
+      17,
+      13
+     ],
+     "target": 2
+    },
+    "reward": 0.1,
+    "completion": "<answer>(17 - 9) * 13</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      17,
+      14,
+      11
+     ],
+     "target": 42
+    },
+    "reward": 0.1,
+    "completion": "<answer>(17 - 11) * 14</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      16,
+      6,
+      9
+     ],
+     "target": 87
+    },
+    "reward": 0.1,
+    "completion": "<think>16 - 6 = 10, 10 * 9 = 90</think>\n<answer>16 - 6 * 9</answer>"
+   },
+   {
+    "problem": {
+     "nums": [
+      18,
+      4,
+      4
+     ],
+     "target": 68
+    },
+    "reward": 0.1,
+    "completion": "<think>18 - 4 = 14, 14 + 4 = 18</think>\n<answer>18 - 4 + 4</answer>"
+   }
+  ]
+ }
+}
